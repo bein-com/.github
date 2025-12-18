@@ -1,0 +1,1 @@
+At beIN MEDIA GROUP in Jeddah, I focused on delivering technical solutions and subscription services to enhance customer experience. My role involved collaborating with colleagues to swiftly address inquiries and resolve technical challenges, which significantly contributed to maintaining high customer satisfaction levels.
